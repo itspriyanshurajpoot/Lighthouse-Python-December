@@ -44,3 +44,54 @@ for i in institute:
     vowels = "aeiouAEIOU"
     if i in vowels :
         print(i)
+
+
+# Compare two strings
+str1 = "ABC"
+str2 = "ABC"
+
+print(str1 is str2) # 
+print(str1 == str2) # 
+
+
+# String repetition
+print(str1 * 2)
+
+# Membership 
+print('A' in str1) # True
+
+# Escape sequence
+# \n, \t, \", \'
+print("Hello\nWorld")
+print("Hello\tWorld")
+print("Hello \"World\"") # Hello "World"
+print('Hello \'World\'') # Hello 'World'
+
+# String formatting
+name = "Rishi"
+age = 30
+# Comma
+print("My name is", name, "and age is", age, sep="-")
+
+# Concatination
+print("My name is " + name + " and age is " + str(age))
+
+# % formatting
+print("My name is %s and age is %d"%(name, age))
+
+# str.format()
+print("My name is {} and age is {}".format(name, age))
+
+# f-string
+print(f"My name is {name} and age is {age}")
+
+# In-built functions
+name = "    Hello World  "
+name1 = "Hello World"
+print(name.lower()) # "      hello world    "
+print(name.upper()) # "     HELLO WORLD     "
+print(name.strip()) # "Hello World"
+print(name1.capitalize()) # Hello world
+print(name1.title()) # Hello World
+print(name1.count('o')) # 2
+print(name1.index('o', 5))
