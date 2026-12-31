@@ -29,7 +29,7 @@ print(value)
 
 
 std2 = Student("Mani", 23, 'Male', 'O+')
-print(std1)
+print(std2)
 
 
 Student.initializeClassProperty("MNOPQR")
